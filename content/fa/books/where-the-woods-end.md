@@ -10,5 +10,7 @@ publisher: "پرتقال"
 year: "۱۳۹۸"
 genre: "فانتزی"
 notes: "چاپ‌های پنجم تا هشتم: ۱۴۰۳"
+goodreads: "https://www.goodreads.com/book/show/56469538"
+behkhaan: "https://behkhaan.ir/books/4b29f6f1-3773-4e4f-8a9d-1e3dd464cfa3"
 cover: "/img/covers/where-the-woods-end.jpg"
 ---

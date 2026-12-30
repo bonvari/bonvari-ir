@@ -1,0 +1,7 @@
+{{- $p := .Params -}}
+{{- if or $p.goodreads $p.behkhaan -}}
+<div class="book-reviews">
+    {{ with $p.goodreads }}<a href="{{ . }}" target="_blank" rel="noopener">{{ i18n "goodreads_label" }}</a>{{ end }}
+    {{ with $p.behkhaan }}<a href="{{ . }}" target="_blank" rel="noopener">{{ i18n "behkhaan_label" }}</a>{{ end }}
+</div>
+{{- end -}}

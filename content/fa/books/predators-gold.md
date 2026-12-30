@@ -10,5 +10,7 @@ publisher: "پرتقال"
 year: "۱۳۹۹"
 genre: "علمی‌تخیلی"
 notes: "چاپ چهارم: ۱۴۰۲"
+goodreads: "https://www.goodreads.com/book/show/56929778"
+behkhaan: "https://behkhaan.ir/books/2045b734-4afd-44c9-bc8e-d17647175ecf"
 cover: "/img/covers/predators-gold.jpg"
 ---

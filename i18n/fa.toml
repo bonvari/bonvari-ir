@@ -79,3 +79,9 @@ other = "ایمیل"
 other = "اینستاگرام: mehdi.bonvari@"
 [contact_goodreads_label]
 other = "گودریدز"
+
+[goodreads_label]
+other = "گودریدز"
+
+[behkhaan_label]
+other = "بهخوان"

@@ -15,3 +15,9 @@ other = "Email"
 other = "Instagram: @mehdi.bonvari"
 [contact_goodreads_label]
 other = "Goodreads"
+
+[goodreads_label]
+other = "Goodreads"
+
+[behkhaan_label]
+other = "Behkhaan"
