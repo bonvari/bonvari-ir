@@ -328,7 +328,10 @@ body.ltr-page .section__more::after { content: '→'; }
 .book-card__title a:hover { color: var(--color-accent); }
 .book-card__author { font-size: 0.85rem; color: var(--color-text-muted); margin-bottom: 0.5rem; }
 .book-card__meta { font-size: 0.8rem; color: var(--color-text-muted); display: flex; gap: 0.75rem; flex-wrap: wrap; }
-.book-reviews { display: flex; gap: 1rem; flex-wrap: wrap; margin-top: 0.6rem; font-size: 0.85rem; }
+.book-reviews { display: flex; gap: 0.4rem 1rem; flex-wrap: wrap; margin-top: 0.9rem; font-size: 0.85rem; }
+.book-reviews__prompt { flex-basis: 100%; color: var(--color-text-muted); }
+.book-reviews a { display: inline-flex; align-items: center; gap: 0.35rem; }
+.book-reviews svg { width: 1.1em; height: 1.1em; flex-shrink: 0; }
 .book-card__meta span { display: inline-flex; align-items: center; gap: 0.25rem; }
 
 /* =========================================

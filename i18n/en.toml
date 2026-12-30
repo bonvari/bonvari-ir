@@ -21,3 +21,7 @@ other = "Goodreads"
 
 [behkhaan_label]
 other = "Behkhaan"
+
+
+[book_reviews_prompt]
+other = "Review this book"
