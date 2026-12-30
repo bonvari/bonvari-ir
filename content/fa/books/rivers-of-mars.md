@@ -13,6 +13,7 @@ summary: "داستان تارا و تمیم، دو نوجوان دانش‌آم�
 goodreads: "https://www.goodreads.com/book/show/61144340"
 behkhaan: "https://behkhaan.ir/books/71cbeb67-9e9d-4e71-8ce3-701e5ff2dfb7"
 cover: "/img/covers/rivers-of-mars.webp"
+image: "/img/og/rivers-of-mars.jpg"
 link: "https://metaphorspace.com/rivers-of-mars-bc/"
 link_text: "فصل‌های اول و دوم را از اینجا بخوانید ←"
 buy_link: "https://baazhbook.ir/product/roodkhanehaye-merikh-book/"

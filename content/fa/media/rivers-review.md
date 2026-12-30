@@ -1,4 +1,5 @@
 ---
+image: /img/og/rivers-of-mars.jpg
 title: "روایت یک رویداد: نشست بررسی کتاب رودخانه‌های مریخ در شهر کتاب"
 slug: "rivers-review"
 date: 2024-01-01

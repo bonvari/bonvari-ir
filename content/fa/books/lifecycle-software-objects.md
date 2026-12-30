@@ -13,4 +13,5 @@ link: "https://metaphorspace.com/category/collection/life-cycle-of-software-obje
 link_text: "متن کامل را اینجا بخوانید"
 goodreads: "https://www.goodreads.com/book/show/7886338"
 cover: "/img/covers/LCoSO.jpg"
+image: "/img/og/lifecycle-software-objects.jpg"
 ---

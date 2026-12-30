@@ -4,6 +4,7 @@ slug: "neverwhere-translation"
 date: 2022-08-29
 jdate: "۷ شهریور ۱۴۰۱"
 description: "شش سال ماجرای ترجمهٔ ناکجای نیل گیمن؛ از انتخاب اسم تا چالش‌های فولکلور و شعر"
+image: /img/og/neverwhere.jpg
 ---
 
 ## نفرین ۶

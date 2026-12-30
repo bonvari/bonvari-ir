@@ -4,6 +4,7 @@ slug: "martian-chronicles-experience"
 date: 2021-02-07
 jdate: "۱۹ بهمن ۱۳۹۹"
 description: "پشت‌پرده‌ی ترجمهٔ حکایت‌های مریخ و سرنوشت پرفراز و نشیب آن"
+image: /img/og/martian-chronicles.jpg
 ---
 
 *تواریخ ایام سیاره‌ی سرخ*
