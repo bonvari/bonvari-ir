@@ -1,0 +1,5 @@
+{{- /* بلوک اسپویلر: {{< spoiler "چه چیزی لو می‌رود" >}} متن {{< /spoiler >}} */ -}}
+<details class="spoiler">
+<summary><strong>هشدار اسپویلر</strong>{{ with .Get 0 }}: {{ . }}{{ end }}</summary>
+{{ .Inner | .Page.RenderString (dict "display" "block") }}
+</details>
