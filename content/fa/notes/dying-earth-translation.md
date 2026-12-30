@@ -1,6 +1,7 @@
 ---
 title: "موجودی که از آوند درآمد"
-slug: "dying-earth-translation"
+slug: "the-dying-earth"
+aliases: ["/notes/dying-earth-translation/"]
 date: 2026-12-30
 jdate: "۹ دی ۱۴۰۵"
 description: "دربارهٔ ترجمهٔ «زمین محتضر»، نوشتهٔ جک ونس؛ با راهنمای تلفظ نام‌ها و فهرست اعلام"
