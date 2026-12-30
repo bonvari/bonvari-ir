@@ -390,20 +390,23 @@ body.ltr-page .section__more::after { content: '→'; }
 .featured-work__desc, .links-site__desc, .media-tile__desc { text-align: justify; text-justify: inter-word; }
 
 /* Spoilers (shortcodes: spoiler, sp, spoiler-all) */
-.spoiler { margin: 0 0 1.5rem; border: 1px solid var(--color-border-hover); border-radius: 10px; background: var(--color-bg-raised); }
-.spoiler summary { padding: 0.75rem 1.1rem; cursor: pointer; }
+.spoiler { margin: 0 0 1.5rem; border: 1px dashed var(--color-accent); border-radius: 10px; background: var(--color-bg-raised); }
+.spoiler summary { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.5rem 1rem; padding: 0.75rem 1.1rem; cursor: pointer; list-style: none; }
+.spoiler summary::-webkit-details-marker { display: none; }
 .spoiler summary strong { color: var(--color-accent-hover); }
+.spoiler__btn { padding: 0.1rem 0.9rem; border-radius: 6px; background: var(--color-accent); color: var(--color-bg); font-size: 0.9em; font-weight: 700; }
+.spoiler__btn::before { content: "نمایش متن"; }
+.spoiler[open] .spoiler__btn::before { content: "پنهان کردن"; }
 .spoiler > :not(summary) { margin-inline: 1.1rem; }
 .sp { cursor: pointer; }
 .sp input { position: absolute; opacity: 0; width: 1px; height: 1px; }
-.sp__tag { padding: 0.1rem 0.6rem; border: 1px dashed var(--color-accent); border-radius: 6px; background: var(--color-accent-dim); color: var(--color-accent-hover); font-size: 0.85em; white-space: nowrap; }
+.sp__tag { margin-inline-end: 0.4rem; padding: 0.1rem 0.6rem; border-radius: 6px; background: var(--color-accent-dim); color: var(--color-accent-hover); font-size: 0.8em; white-space: nowrap; }
+.sp__text { filter: blur(6px); user-select: none; -webkit-user-select: none; }
+.sp:hover .sp__tag { background: var(--color-accent); color: var(--color-bg); }
 .sp input:focus-visible + .sp__tag { outline: 2px solid var(--color-accent-hover); outline-offset: 2px; }
-.sp__text, .sp input:checked ~ .sp__tag { display: none; }
-.sp input:checked ~ .sp__text { display: inline; }
-.sp input:focus-visible:checked ~ .sp__text { outline: 1px dashed var(--color-accent); }
+.sp input:checked ~ .sp__text,
+.entry-content:has(.sp-all input:checked) .sp__text { filter: none; user-select: auto; -webkit-user-select: auto; }
 .sp-all { display: inline-flex; align-items: center; gap: 0.5rem; margin-bottom: 1.5rem; cursor: pointer; }
-.entry-content:has(.sp-all input:checked) .sp__tag { display: none; }
-.entry-content:has(.sp-all input:checked) .sp__text { display: inline; }
 
 /* Figures & captions */
 .entry-content figure { margin: 2.5rem 0; }
